@@ -1,0 +1,28 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+
+const HomeBottomText = () => {
+  return (
+    <div className='font-[font2] flex items-center justify-center gap-2 '>
+      <p
+        class='absolute w-64 right-0 bottom-28 font-[font1] text-xs leading-tight
+              md:w-72 md:bottom-32 md:text-sm md:leading-normal
+              lg:w-[20vw] lg:right-20 lg:bottom-42 lg:text-sm lg:leading-relaxed
+              text-right pr-4'
+      >
+        K72 est une agence qui pense chaque action pour nourrir la marque. Demain,
+        dans 5 mois et dans 5 ans. On cherche la friction qui crée l’étincelle pour
+        générer de l’émotion. Pour assurer une relation honnête, on est sans filtre,
+        on dit ce qui doit être dit, on fait ce qui doit être fait.
+      </p>
+      <div className='lg:border-3 border-2 hover:border-[#D3FD50] hover:text-[#D3FD50] lg:h-25 flex items-center px-3  lg:px-8 border-white rounded-full uppercase'>
+        <Link className='text-[6vw] lg:mt-6' to='/projects'>Projets</Link>
+      </div>
+      <div className='lg:border-3 border-2 hover:border-[#D3FD50] hover:text-[#D3FD50]  lg:h-25 flex items-center px-3 lg:px-8 border-white rounded-full uppercase'>
+        <Link className='text-[6vw] lg:mt-6' to='/agence'>agence</Link>
+      </div>
+    </div>
+  )
+}
+
+export default HomeBottomText
